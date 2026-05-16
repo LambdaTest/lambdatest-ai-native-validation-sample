@@ -1,306 +1,136 @@
-# 🚀 LambdaTest AI Cloud GitHub App Integration
+# TestMu AI Cloud GitHub App Integration (Formerly LambdaTest)
 
-<div align="center">
+<p align="center">
+  <a href="https://www.testmuai.com/"><img src="https://img.shields.io/badge/MADE%20BY%20TestMu%20AI-000000.svg?style=for-the-badge&labelColor=000" alt="Made by TestMu AI"></a>
+  <a href="https://github.com/apps/lambdatest-ai-cloud"><img src="https://img.shields.io/github/v/release/LambdaTest/lambdatest-ai-native-validation-sample.svg?style=for-the-badge&labelColor=000000" alt="GitHub release"></a>
+  <a href="https://community.testmuai.com/"><img src="https://img.shields.io/badge/Join%20the%20community-blueviolet.svg?style=for-the-badge&labelColor=000000" alt="Community"></a>
+</p>
 
-![LambdaTest Logo](https://github.com/LambdaTest/lambdatest-github-app-sample/blob/main/lambdatest_logo.svg)
+## Getting Started
 
-**Automate test case generation for your pull requests with AI-native testing**
+[TestMu AI](https://www.testmuai.com/) (Formerly LambdaTest) is the world's first full-stack AI Agentic Quality Engineering platform that empowers teams to test intelligently, smarter, and ship faster. Built for scale, it offers a full-stack testing cloud with 10K+ real devices and 3,000+ browsers. With AI-native test management, MCP servers, and agent-based automation, TestMu AI supports Selenium, Appium, Playwright, and all major frameworks. 
 
-[![Install App](https://img.shields.io/badge/Install-GitHub%20App-brightgreen?style=for-the-badge&logo=github)](https://github.com/apps/lambdatest-ai-cloud)
-[![Documentation](https://img.shields.io/badge/Documentation-Read%20More-blue?style=for-the-badge&logo=gitbook)](https://www.lambdatest.com/support/api-doc/?key=test-management)
-[![Support](https://img.shields.io/badge/Support-Get%20Help-orange?style=for-the-badge&logo=github)](https://www.lambdatest.com/contact-us)
+With TestMu AI (Formerly LambdaTest), you can automatically generate and execute comprehensive test cases for your GitHub pull requests using AI-native validation, enabling seamless integration of intelligent test generation directly within your GitHub workflow.
 
-</div>
-
----
-
-## 📋 Table of Contents
-
-- [🎯 Overview](#-overview)
-- [✨ Features](#-features)
-- [🚀 Quick Start](#-quick-start)
-- [⚙️ Configuration](#️-configuration)
-- [📖 Usage Guide](#-usage-guide)
-- [🔧 Configuration Parameters](#-configuration-parameters)
-- [📊 How to Find Configuration Values](#-how-to-find-configuration-values)
-- [✅ Verification Steps](#-verification-steps)
-- [🤝 Contributing](#-contributing)
-- [📞 Support](#-support)
-
----
-
-## 🎯 Overview
-
-The **LambdaTest AI Cloud GitHub App** revolutionizes your testing workflow by automatically generating comprehensive test cases for your pull requests. This intelligent integration analyzes your code changes and creates relevant automated tests, ensuring your applications are thoroughly tested before deployment.
-
-### 🌟 Why Choose LambdaTest AI Cloud?
-
-- **🤖 AI-Powered Test Generation**: Automatically creates test cases based on your code changes
-- **🔄 Seamless Integration**: Works directly with your GitHub pull requests
-- **⚡ Real-time Testing**: Instant test execution and reporting
-- **📈 Comprehensive Coverage**: Supports UI, API, and cross-browser testing
-- **🎯 Smart Analysis**: Understands your codebase and generates contextually relevant tests
-
-> **📖 Learn More**: Discover [why KaneAI is transforming test automation](https://www.lambdatest.com/support/docs/why-we-need-kane-ai/) and how it addresses traditional testing challenges.
-
----
-
-## ✨ Features
-
-| Feature | Description | Benefit |
-|---------|-------------|---------|
-| 🧠 **AI Test Generation** | Automatically generates test cases from PR changes | Saves time and ensures comprehensive coverage |
-| 🔄 **Automated Execution** | Runs tests immediately after generation | Instant feedback on code quality |
-| 📊 **Detailed Reporting** | Provides comprehensive test reports | Clear visibility into test results |
-| 🌐 **Cross-browser Testing** | Tests across multiple browsers and devices | Ensures compatibility across platforms |
-| 🔗 **GitHub Integration** | Native GitHub App with PR comments | Seamless workflow integration |
-| 📈 **Scalable Testing** | Handles projects of any size | Grows with your development needs |
-
----
-
-## 🚀 Quick Start
+- [Sign up on TestMu AI](https://www.testmuai.com/register/) (Formerly LambdaTest).
+- Follow the [TestMu AI Documentation](https://www.testmuai.com/support/docs/) for the full setup walkthrough.
 
 ### Prerequisites
 
-- ✅ GitHub Admin access to your repository
-- ✅ Active LambdaTest account
-- ✅ Deployed application URL for testing
+- GitHub Admin access to your repository
+- An active TestMu AI (Formerly LambdaTest) account
+- A deployed application URL for testing
+- A TestMu AI (Formerly LambdaTest) account with your username and access key
 
-### Step 1: Install the GitHub App
+### Setup
 
-<div align="center">
+Clone and set up the configuration:
 
-[![Install LambdaTest App](https://img.shields.io/badge/🔗_Install_LambdaTest_App-Click_Here-4A90E2?style=for-the-badge&logo=github)](https://github.com/apps/lambdatest-ai-cloud)
+```bash
+git clone https://github.com/LambdaTest/lambdatest-ai-native-validation-sample && cd lambdatest-ai-native-validation-sample
+```
 
-</div>
-
-1. **Navigate to the App**: Click the button above or visit [LambdaTest AI Cloud GitHub App](https://github.com/apps/lambdatest-ai-cloud)
-
-2. **Install the App**: 
-   - Click **"Install"** or **"Configure"** if already installed
-   - Select repositories (All repositories or specific ones)
-   - Complete the installation process
-
-3. **Authorize**: Complete the authorization to link your GitHub account with LambdaTest
-
-### Step 2: Configure Your Repository
+Install the [LambdaTest AI Cloud GitHub App](https://github.com/apps/lambdatest-ai-cloud) on your repository.
 
 Create a configuration file at `.lambdatest/config.yaml` in your repository root:
 
 ```yaml
 # LambdaTest Configuration
-# ========================
-
-# Project and folder configuration
 project_id: "your_project_id"
 folder_id: "your_folder_id"
-
-# Test Run configuration
 assignee: 123456
 environment_id: 78901
-
-# Test URL for automation
-test_url: "https://demo.lambdatestinternal.com/"
-
+test_url: "https://your-app-url.com/"
 ```
 
-### Step 3: Start Testing
+Set your credentials as environment variables.
 
-Create a pull request and add a comment:
+**macOS / Linux:**
+
+```bash
+export LT_USERNAME="YOUR_USERNAME"
+export LT_ACCESS_KEY="YOUR_ACCESS_KEY"
+```
+
+**Windows:**
+
+```bash
+set LT_USERNAME="YOUR_USERNAME"
+set LT_ACCESS_KEY="YOUR_ACCESS_KEY"
+```
+
+### Run tests
+
+To trigger AI-native test validation, create a pull request and add a comment:
 
 ```
 @LambdaTest Validate this PR
 ```
 
-🎉 **That's it!** The LambdaTest App will automatically analyze your changes and generate comprehensive test cases.
-
----
-
-## ⚙️ Configuration
-
-### 📁 File Structure
+Or use any of the following:
 
 ```
-your-repository/
-├── .lambdatest/
-│   └── config.yaml          # LambdaTest configuration
-├── src/                     # Your application code
-└── README.md               # This file
-```
-
-### 🔧 Configuration File
-
-The `.lambdatest/config.yaml` file is the heart of your LambdaTest integration. It contains all the necessary settings for test generation and execution.
-
----
-
-## 📖 Usage Guide
-
-### 🎯 Basic Usage
-
-1. **Create a Pull Request** with your code changes
-2. **Add a Comment** to trigger test generation:
-   ```
-   @LambdaTest Validate this PR
-   # OR
-   @LambdaTest Generate test cases
-   # OR
-   @kaneai Generate test cases
-   ```
-3. **Watch the Magic** as LambdaTest:
-   - Analyzes your code changes
-   - Generates relevant test cases
-   - Identifies similar existing test cases
-   - Combines all tests for comprehensive coverage
-   - Runs the complete test suite
-4. **Review Results** in the PR comments and LambdaTest dashboard
-
-### 🔄 Workflow Integration
-
-```mermaid
-graph LR
-    A[Create PR] --> B[Add Comment]
-    B --> C[LambdaTest Analyzes Code]
-    C --> D[Generates Test Cases]
-    D --> E[Identifies Similar Test Cases]
-    E --> F[Combines All Tests]
-    F --> G[Runs Tests]
-    G --> H[Reports Results]
-    H --> I[PR Updated with Results]
-```
-
----
-
-## 🔧 Configuration Parameters
-
-> **📚 API Reference**: All configuration IDs (`project_id`, `folder_id`, `assignee`, `environment_id`) can be found in the [LambdaTest API Documentation](https://www.lambdatest.com/support/api-doc/?key=test-management). Use the Test Manager API endpoints to retrieve these values.
-
-| Parameter | Description | Required | Example | Type |
-|-----------|-------------|----------|---------|------|
-| `project_id` | Your LambdaTest project identifier | ✅ Yes | `"01K88GEM5X8BDHWWVY819YTYVA"` | String |
-| `folder_id` | Folder ID where tests will be organized | ✅ Yes | `"01K88GFKKP1TDP3AYBP725VAPW"` | String |
-| `assignee` | User ID to assign test runs | ✅ Yes | `17398756` | Number |
-| `environment_id` | Test environment configuration ID | ✅ Yes | `156989` | Number |
-| `test_url` | URL of your deployed application | ✅ Yes | `"https://demo.lambdatestinternal.com/"` | String |
----
-
-## 📊 How to Find Configuration Values
-
-### 💡 Pro Tip
-**For programmatic access to these values, use the [LambdaTest API Documentation](https://www.lambdatest.com/support/api-doc/) with Test Manager endpoints.**
-
-### 🔍 Project ID & Folder ID
-
-1. **Log into** [LambdaTest Dashboard](https://accounts.lambdatest.com/login)
-2. **Navigate** to your project
-3. **Copy the IDs** from the URL or project settings
-   ```
-   URL: https://test-manager.lambdatest.com/project/01K88GEM5X8BDHWWVY819YTYVA
-   Project ID: 01K88GEM5X8BDHWWVY819YTYVA
-   ```
-4. **API Method**: Use `GET /test-manager/projects` endpoint to retrieve project and folder IDs programmatically
----
-
-### 🎯 Basic Commands
-
-```bash
-# Generate test cases for the entire PR
 @LambdaTest Generate test cases
 @kaneai Generate test cases
 ```
 
-### 📝 Comment Examples
+The TestMu AI app will automatically analyze your code changes, generate comprehensive test cases, identify similar existing test cases, combine all tests for coverage, and run the complete test suite.
 
-<details>
-<summary>📋 Click to see example PR comments</summary>
+View results on your TestMu AI dashboard.
 
-```markdown
-## 🧪 Test Generation Request
+### Local testing with TestMu AI Tunnel
 
-@LambdaTest Generate test cases
-# OR
-@kaneai Generate test cases
+To test locally hosted apps, set up the TestMu AI tunnel. OS-specific guides:
 
-**Changes in this PR:**
-- Added new user authentication flow
-- Updated payment processing logic
-- Modified UI components for better UX
+- [Local Testing on Windows](https://www.testmuai.com/support/docs/local-testing-for-windows/)
+- [Local Testing on macOS](https://www.testmuai.com/support/docs/local-testing-for-macos/)
+- [Local Testing on Linux](https://www.testmuai.com/support/docs/local-testing-for-linux/)
 
-**Test Requirements:**
-- UI testing for new components
-- API testing for authentication endpoints
-- Cross-browser compatibility testing
+Add the following to your capabilities:
+
+```js
+tunnel: true,
 ```
 
-</details>
+## Contributions
 
----
+Contributions are welcome. Open an issue to discuss your idea before submitting a pull request. When reporting bugs, include your Node.js version, OS, and npm version.
 
-## ✅ Verification Steps
+## TestMu AI (Formerly LambdaTest) Community
 
-### 🔍 Pre-deployment Checklist
+Connect with testers and developers in the [TestMu AI Community](https://community.testmuai.com/). Ask questions, share what you are building, and discuss best practices in test automation and DevOps.
+  
+## TestMu AI (Formerly LambdaTest) Certifications
 
-- [ ] ✅ `.lambdatest/config.yaml` file is committed to your repository
-- [ ] ✅ LambdaTest bot appears in your repository's integrations
-- [ ] ✅ All configuration parameters are correctly set
-- [ ] ✅ Test URL is accessible and working
-- [ ] ✅ LambdaTest account is properly linked
+Earn free [TestMu AI Certifications](https://www.testmuai.com/certifications/) for testers, developers, and QA engineers. Validate your skills in Selenium, Cypress, Playwright, Appium, Espresso and more. Industry-recognized, shareable on LinkedIn, and built by practitioners, not marketers.
 
-### 🧪 Testing the Integration
+## Learning Resources by TestMu AI (Formerly LambdaTest)
 
-1. **Create a Test PR** with some code changes
-2. **Add the Comment**: `@LambdaTest Generate test cases`
-3. **Wait for Response** (usually 2-5 minutes)
-4. **Check Results** in PR comments and LambdaTest dashboard
-5. **Verify Test Execution** and review generated reports
+Learn modern testing through tutorials, guides, videos, and weekly updates:
 
-### 🚨 Troubleshooting
+* [TestMu AI Blog](https://www.testmuai.com/blog/)
+* [TestMu AI Learning Hub](https://www.testmuai.com/learning-hub/)
+* [TestMu AI on YouTube](https://www.youtube.com/@TestMuAI)
+* [TestMu AI Newsletter](https://www.testmuai.com/newsletter/)
+  
+## LambdaTest is Now TestMu AI
 
-| Issue | Solution |
-|-------|----------|
-| Bot doesn't respond | Check if app is installed and authorized |
-| Configuration errors | Verify `.lambdatest/config.yaml` syntax |
-| Test failures | Check test URL accessibility and environment settings |
-| Missing permissions | Ensure GitHub Admin access for app installation |
+On **January 12, 2026**, [LambdaTest evolved to TestMu AI](https://www.testmuai.com/lambdatest-is-now-testmuai/), the world's first fully autonomous **Agentic AI Quality Engineering Platform**.
 
----
+Same team. Same infrastructure. Same customer accounts. All existing LambdaTest logins, scripts, capabilities, and integrations continue to work without change.
 
-## 🤝 Contributing
+Find the new home for [LambdaTest](https://www.testmuai.com).
 
-We welcome contributions! Here's how you can help:
+### How LambdaTest Evolved into TestMu AI
 
-1. **🐛 Report Issues**: Found a bug? [Create an issue](https://github.com/lambdatest/lambdatest-github-app-sample/issues)
-2. **💡 Suggest Features**: Have an idea? [Start a discussion](https://github.com/lambdatest/lambdatest-github-app-sample/discussions)
-3. **📝 Improve Documentation**: Help us make this README better
-4. **🔧 Submit PRs**: Fix bugs or add features
+In 2017, we launched LambdaTest with a simple mission: make testing fast, reliable, and accessible. As LambdaTest grew, we expanded into Test Intelligence, Visual Regression Testing, Accessibility Testing, API Testing, and Performance Testing, covering the full depth of the testing lifecycle.
 
----
+As software development entered the AI era, testing had to evolve, too. We rebuilt the architecture to be AI-native from the ground up, with autonomous agents that **plan, author, execute, analyze, and optimize tests** while keeping humans in the loop. The platform integrates with your repos, CI, IDEs, and terminals, continuously learning from every code change and development signal.
 
-## 📞 Support
+That evolution earned a new name: **TestMu AI**, built for an AI-first future of quality engineering. TestMu is not a new name for us. It is the name of our annual community conference, which has brought together 100,000+ quality engineers to discuss how AI would reshape testing, long before that became an industry norm. 
 
-### 🆘 Need Help?
+What started as a high-performance cloud testing platform has transformed into an AI-native, multi-agent system powering a connected, end-to-end quality layer. That evolution defined a new identity: LambdaTest evolved into TestMu AI, built for an AI-first future of quality engineering.
 
-- **📚 Documentation**: [LambdaTest Support Docs](https://www.lambdatest.com/support/docs/)
-- **💬 Community**: [LambdaTest Community](https://community.lambdatest.com/)
-- **🐛 Bug Reports**: [GitHub Issues](https://github.com/lambdatest/lambdatest-github-app-sample/issues)
-- **📧 Email Support**: [support@lambdatest.com](mailto:support@lambdatest.com)
+## Support
 
-### 🔗 Useful Links
-
-- [LambdaTest Website](https://www.lambdatest.com/)
-- [GitHub App Marketplace](https://github.com/marketplace)
-- [LambdaTest Documentation](https://www.lambdatest.com/support/docs/)
-- [API Documentation](https://www.lambdatest.com/support/docs/api-reference/)
-
----
-
-<div align="center">
-
-**Made with ❤️ by the LambdaTest Team**
-
-[![LambdaTest](https://img.shields.io/badge/LambdaTest-AI%20Cloud-4A90E2?style=for-the-badge&logo=github)](https://www.lambdatest.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-Integration-24292e?style=for-the-badge&logo=github)](https://github.com/apps/lambdatest-ai-cloud)
-
-*Automate your testing workflow with AI-powered test generation*
-
-</div>
+Got a question? Email [support@testmuai.com](mailto:support@testmuai.com) or chat with us 24x7 from our chat portal.
